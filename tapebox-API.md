@@ -102,6 +102,21 @@ Creates a new mixtape
 * Headers
   * `Location=/mixtapes/{mixtape_id}`
 
+### Access a shared mixtape
+Listen to a mixtape via a shared link. Without begin authenticated. 
+
+#### Request
+
+* Path: `/mixtape/shared/{id}`
+* Method: `GET`
+* Path Parameters: 
+  * `id` (type:`string`)
+
+#### Response
+
+* Status: `200`
+* Content: ???
+
 ## Titles `/titles`
 
 Fields:
